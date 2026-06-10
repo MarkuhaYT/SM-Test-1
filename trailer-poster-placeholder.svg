@@ -1,0 +1,11 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">Trailer poster placeholder</title>
+<desc id="desc">Replace this with your trailer thumbnail.</desc>
+<rect width="1280" height="720" fill="#020014"/>
+<path d="M0 550 C150 470 260 510 390 455 C520 400 610 300 735 390 C860 480 1000 450 1280 560 L1280 720 L0 720Z" fill="#0018B8"/>
+<path d="M0 610 C230 530 436 600 640 520 C853 436 1054 525 1280 596 L1280 720 L0 720Z" fill="#00A9FF" opacity=".8"/>
+<text x="640" y="250" text-anchor="middle" font-family="monospace" font-weight="900" font-size="80" fill="white">TRAILER</text>
+<text x="640" y="325" text-anchor="middle" font-family="monospace" font-weight="900" font-size="36" fill="#FFE94C">PLACEHOLDER</text>
+<circle cx="640" cy="425" r="64" fill="#0E0E35" stroke="white" stroke-width="6"/>
+<path d="M623 387 L623 463 L686 425Z" fill="white"/>
+</svg>

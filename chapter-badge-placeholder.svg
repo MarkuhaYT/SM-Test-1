@@ -1,0 +1,9 @@
+<svg width="720" height="420" viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">Chapter badge placeholder</title>
+<desc id="desc">Replace this with Chapter 1 title artwork.</desc>
+<rect width="720" height="420" fill="#000"/>
+<rect x="28" y="28" width="664" height="364" fill="#08081D" stroke="#2534FF" stroke-width="4"/>
+<text x="360" y="145" text-anchor="middle" font-family="monospace" font-weight="900" font-size="62" fill="white">Chapter 1</text>
+<text x="360" y="220" text-anchor="middle" font-family="monospace" font-weight="900" font-size="42" fill="#42EEFF">THE BEGINNING</text>
+<text x="360" y="295" text-anchor="middle" font-family="monospace" font-weight="900" font-size="26" fill="#FFE94C">PLACEHOLDER ART</text>
+</svg>

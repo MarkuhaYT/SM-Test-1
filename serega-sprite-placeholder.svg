@@ -1,0 +1,17 @@
+<svg width="520" height="520" viewBox="0 0 520 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">Serega sprite placeholder</title>
+<desc id="desc">Replace this with your hamster sprite or animated GIF.</desc>
+<rect width="520" height="520" fill="#050505"/>
+<g filter="url(#glow)">
+  <ellipse cx="260" cy="278" rx="132" ry="150" fill="#D8D8D8"/>
+  <circle cx="178" cy="172" r="50" fill="#D8D8D8"/>
+  <circle cx="342" cy="172" r="50" fill="#D8D8D8"/>
+  <circle cx="212" cy="248" r="17" fill="#090909"/>
+  <circle cx="308" cy="248" r="17" fill="#090909"/>
+  <path d="M244 293 L276 293 L260 313 Z" fill="#FF8BA0"/>
+  <path d="M222 350 C250 377 279 377 306 350" stroke="#111" stroke-width="10" stroke-linecap="round"/>
+  <path d="M172 96 C212 86 244 104 260 128 C280 98 320 87 354 100 C323 72 199 69 172 96Z" fill="#34DCFF" opacity=".85"/>
+  <text x="260" y="480" text-anchor="middle" font-family="monospace" font-weight="900" font-size="34" fill="white">SEREGA SPRITE</text>
+</g>
+<defs><filter id="glow"><feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#45E8FF" flood-opacity=".75"/></filter></defs>
+</svg>

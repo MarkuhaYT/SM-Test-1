@@ -1,0 +1,23 @@
+<svg width="1400" height="820" viewBox="0 0 1400 820" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">Pixel World castle placeholder</title>
+<desc id="desc">Replace this with your main hero artwork: Pixel World castle, Serega, characters, and blue magic ribbon.</desc>
+<rect width="1400" height="820" fill="black"/>
+<g opacity=".95">
+  <path d="M0 670 C200 560 338 616 497 560 C627 513 721 467 890 545 C1040 615 1188 557 1400 667 L1400 820 L0 820 Z" fill="#050061"/>
+  <path d="M0 705 C220 630 394 684 515 626 C631 571 758 569 909 635 C1065 704 1210 622 1400 704 L1400 820 L0 820 Z" fill="#006BFF" opacity=".78"/>
+  <path d="M65 705 C330 599 529 650 700 612 C873 573 1032 621 1337 705" stroke="#42EEFF" stroke-width="12" opacity=".85"/>
+</g>
+<g transform="translate(700 380)" filter="url(#glow)">
+  <path d="M-280 170 L-245 -40 L-198 20 L-188 -110 L-110 12 L-83 -70 L-42 42 L0 -180 L42 42 L83 -70 L110 12 L188 -110 L198 20 L245 -40 L280 170 Z" fill="#070A2D" stroke="#00C8FF" stroke-width="8"/>
+  <rect x="-35" y="-300" width="70" height="210" fill="#111147" stroke="#2F62FF" stroke-width="6"/>
+  <rect x="-16" y="-260" width="32" height="64" fill="#000" opacity=".65"/>
+  <rect x="-18" y="120" width="36" height="50" fill="#00E6FF" opacity=".8"/>
+</g>
+<g fill="#42EEFF" opacity=".9">
+  <path d="M180 150h12v36h36v12h-36v36h-12v-36h-36v-12h36z"/>
+  <path d="M1210 130h8v24h24v8h-24v24h-8v-24h-24v-8h24z"/>
+  <path d="M980 75h7v21h21v7h-21v21h-7v-21h-21v-7h21z"/>
+  <path d="M328 240h6v18h18v6h-18v18h-6v-18h-18v-6h18z"/>
+</g>
+<defs><filter id="glow"><feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#00D9FF"/></filter></defs>
+</svg>

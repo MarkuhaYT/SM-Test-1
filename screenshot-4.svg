@@ -1,0 +1,16 @@
+<svg width="960" height="540" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">Screenshot placeholder 4</title>
+<desc id="desc">Replace this with an in-game screenshot.</desc>
+<rect width="960" height="540" fill="#050505"/>
+<rect x="18" y="18" width="924" height="504" fill="#0B0B25" stroke="#FAFAFA" stroke-width="4"/>
+<g opacity=".92">
+  <rect x="70" y="360" width="820" height="86" fill="#08105E"/>
+  <rect x="100" y="330" width="92" height="116" fill="#00B9FF" opacity=".65"/>
+  <rect x="240" y="280" width="90" height="166" fill="#111" stroke="#00E3FF" stroke-width="5"/>
+  <rect x="420" y="250" width="120" height="196" fill="#111" stroke="#3333FF" stroke-width="5"/>
+  <rect x="700" y="305" width="130" height="141" fill="#111" stroke="#FF3158" stroke-width="5"/>
+  <circle cx="480" cy="230" r="28" fill="#FF3158"/>
+</g>
+<text x="480" y="90" text-anchor="middle" font-family="monospace" font-weight="900" font-size="42" fill="white">CHASE SEQUENCE</text>
+<text x="480" y="488" text-anchor="middle" font-family="monospace" font-weight="900" font-size="24" fill="#42EEFF">SCREENSHOT SLOT 4</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">Serega Madness placeholder logo</title>
+<desc id="desc">Replace this SVG with the real Serega Madness logo.</desc>
+<rect width="1200" height="260" fill="black"/>
+<g filter="url(#glow)">
+  <text x="600" y="132" text-anchor="middle" font-family="monospace" font-weight="900" font-size="92" fill="white" letter-spacing="-6">SEREGA</text>
+  <text x="600" y="218" text-anchor="middle" font-family="monospace" font-weight="900" font-size="74" fill="#48E7FF" letter-spacing="-4">MADNESS</text>
+  <rect x="533" y="58" width="54" height="54" fill="#FF3158"/>
+  <path d="M560 101 C543 89 535 78 540 67 C545 56 557 60 560 69 C563 60 575 56 580 67 C586 78 577 89 560 101Z" fill="white"/>
+</g>
+<defs>
+  <filter id="glow" x="0" y="0" width="1200" height="260" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+    <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#00D9FF" flood-opacity="0.7"/>
+    <feDropShadow dx="0" dy="0" stdDeviation="12" flood-color="#2020FF" flood-opacity="0.45"/>
+  </filter>
+</defs>
+</svg>
